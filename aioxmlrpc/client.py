@@ -70,9 +70,6 @@ class AioTransport(xmlrpc.Transport):
                 'POST', url, headers=headers, data=request_body,
                 connector=self._connector, loop=self._loop)
             body = yield from response.text()
-            if response.status != 200:
-                raise ProtocolError(url, response.status,
-                                    body, response.headers)
         except asyncio.CancelledError:
             raise
         except ProtocolError:
