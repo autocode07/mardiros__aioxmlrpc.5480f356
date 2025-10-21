@@ -138,9 +138,6 @@ class ServerProxy(xmlrpc.ServerProxy):
             verbose=self.__verbose
             )
 
-        if len(response) == 1:
-            response = response[0]
-
         return response
 
     def close(self):
