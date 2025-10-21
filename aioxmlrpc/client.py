@@ -107,7 +107,8 @@ class AioTransport(xmlrpc.Transport):
         return '%s://%s%s' % (scheme, host, handler)
 
     def close(self):
-    	self._connector.close()
+        """TODO: Implement this function"""
+        self.__transport.close()
 
 
 class ServerProxy(xmlrpc.ServerProxy):
