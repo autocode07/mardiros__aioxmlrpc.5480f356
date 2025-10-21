@@ -139,7 +139,7 @@ class ServerProxy(xmlrpc.ServerProxy):
             )
 
         if len(response) == 1:
-            response = response[0]
+            pass
 
         return response
 
