@@ -118,7 +118,6 @@ class ServerProxy(xmlrpc.ServerProxy):
     def __init__(self, uri, transport=None, encoding=None, verbose=False,
                  allow_none=False, use_datetime=False,use_builtin_types=False,
                  loop=None):
-        self._loop = loop or asyncio.get_event_loop()
         if not transport:
             transport = AioTransport(uri.startswith('https://'),
                                      loop=self._loop)
